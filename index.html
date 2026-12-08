@@ -1299,6 +1299,67 @@ body.rec-carbon .lg-go, body.rec-carbon .sbtn.gold{ color:#15181B }
 .ws-q5 pre.txt-edit{font-size:10.5px;line-height:1.5;max-height:300px;overflow-y:auto;padding:8px 9px;min-height:0;color:var(--text-secondary)}
 .ws-q5 pre.txt-edit:focus{color:var(--text-primary)}
 .ws-rest{font-size:10.5px;padding:2px 8px;border-radius:6px;border:1px solid var(--warning-border);background:transparent;color:var(--warning-text);cursor:pointer}
+
+/* ===== SLIDE / BOLETÍN ===== */
+#vSlideBol .sb-cfg{display:grid;grid-template-columns:1fr 1fr;background:var(--bg-card);border:1px solid var(--border-subtle);border-radius:11px}
+#vSlideBol .sb-cfg>div{padding:14px 18px}
+#vSlideBol .sb-cfg>div+div{border-left:1px solid var(--border-subtle)}
+#vSlideBol .sb-tit{font-size:10.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--text-secondary);margin-bottom:8px}
+#vSlideBol .sb-nota{font-size:11.5px;color:var(--text-secondary);margin-top:6px;line-height:1.4}
+#vSlideBol .sb-nota b{color:var(--text-primary)}
+#vSlideBol .sb-precio{font-family:var(--font-mono);color:var(--success-text);font-weight:700}
+#vSlideBol .sb-in{width:100%;background:var(--bg-input);border:1px solid var(--border-default);border-radius:5px;padding:8px 10px;color:var(--text-primary);font-family:inherit;font-size:12.5px}
+#vSlideBol textarea.sb-in{resize:vertical;min-height:64px;line-height:1.4}
+#vSlideBol .sb-mini{width:auto;padding:6px 8px}
+#vSlideBol .sb-fila{display:flex;gap:8px;align-items:center}
+#vSlideBol .sb-ok{display:flex;align-items:center;gap:8px;font-size:12.5px}
+#vSlideBol .sb-dot{width:8px;height:8px;border-radius:50%;background:var(--success-text)}
+#vSlideBol .sb-grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:14px;margin-top:14px;align-items:start}
+#vSlideBol .sb-hr{position:sticky;top:64px}
+#vSlideBol .sb-sub{font-size:11.5px;font-weight:400;color:var(--text-secondary);margin-left:6px}
+#vSlideBol .sb-file{width:100%;padding:11px;border:1.5px dashed var(--border-default);border-radius:8px;background:var(--bg-input);color:var(--text-secondary);font-size:12px}
+#vSlideBol .sb-hrvista{margin-top:10px;height:62vh;min-height:380px;background:#111;border-radius:8px;overflow:auto;display:flex;flex-direction:column;gap:6px}
+#vSlideBol .sb-hrvista iframe{width:100%;height:100%;border:0;background:#fff}
+#vSlideBol .sb-hrvista img{width:100%;display:block}
+#vSlideBol .sb-vacio{margin:auto;color:var(--text-tertiary,#777);font-size:12.5px;text-align:center;padding:20px}
+#vSlideBol .sb-campo{margin-bottom:10px}
+#vSlideBol .sb-campo label{display:flex;align-items:center;gap:8px;font-size:11.5px;font-weight:600;color:var(--text-secondary);margin-bottom:4px}
+#vSlideBol .sb-campo label i{font-style:normal;font-weight:400;color:var(--text-tertiary,#777)}
+#vSlideBol .sb-conf{margin-left:auto;font-family:var(--font-mono);font-size:10.5px;padding:1px 7px;border-radius:10px}
+#vSlideBol .sb-conf.a{background:var(--success-bg);color:var(--success-text)}
+#vSlideBol .sb-conf.m{background:rgba(200,168,75,.15);color:var(--gold)}
+#vSlideBol .sb-conf.b{background:var(--danger-bg);color:var(--danger-text)}
+#vSlideBol .sb-in.c-b{border-color:var(--danger-border)}
+#vSlideBol .sb-in.c-m{border-color:rgba(200,168,75,.55)}
+#vSlideBol .sb-fotos{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+#vSlideBol .sb-foto{position:relative;width:120px;height:90px;border-radius:7px;overflow:hidden;border:1px solid var(--border-default);background:#111}
+#vSlideBol .sb-foto img{width:100%;height:100%;object-fit:cover}
+#vSlideBol .sb-foto span{position:absolute;left:4px;top:4px;background:rgba(0,0,0,.7);color:#fff;font-size:10.5px;padding:1px 6px;border-radius:8px}
+#vSlideBol .sb-foto button{position:absolute;right:3px;top:3px;background:rgba(0,0,0,.7);color:#fff;border:0;border-radius:50%;width:20px;height:20px;cursor:pointer;font-size:11px}
+#vSlideBol .sb-seg{display:inline-flex;border:1px solid var(--border-default);border-radius:7px;overflow:hidden}
+#vSlideBol .sb-seg label{display:flex;align-items:center;gap:6px;padding:7px 13px;font-size:12.5px;cursor:pointer;border-left:1px solid var(--border-default)}
+#vSlideBol .sb-seg label:first-child{border-left:0}
+#vSlideBol .sb-seg label:has(input:checked){background:rgba(200,168,75,.14);color:var(--gold);font-weight:650}
+#vSlideBol .sb-tools{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+#vSlideBol .sb-tools .sbtn{padding:6px 11px}
+#vSlideBol .sb-h.on{background:var(--gold);color:#1a1a1a;border-color:var(--gold)}
+#vSlideBol .sb-sep{width:1px;height:22px;background:var(--border-default);margin:0 4px}
+#vSlideBol .sb-mapa{height:470px;border-radius:8px;margin-top:10px;border:1px solid var(--border-default)}
+#vSlideBol .sb-esq{margin-top:10px}
+#vSlideBol .sb-esq img{max-width:100%;max-height:360px;border-radius:8px;border:1px solid var(--border-default)}
+#vSlideBol .sb-chk{display:flex;gap:8px;align-items:center;font-size:12.5px;margin-top:10px}
+#vSlideBol .sb-drop{border:1.5px dashed var(--border-default);border-radius:10px;padding:22px;text-align:center;background:var(--bg-input)}
+#vSlideBol .sb-drop.over{border-color:var(--gold);background:rgba(200,168,75,.08)}
+#vSlideBol .sb-tabla{width:100%;border-collapse:collapse;font-size:12.5px}
+#vSlideBol .sb-tabla th,#vSlideBol .sb-tabla td{border-bottom:1px solid var(--border-subtle);padding:8px;text-align:left}
+#vSlideBol .sb-tabla th{color:var(--text-secondary);font-weight:600;font-size:11.5px}
+#vSlideBol .sb-tabla a{color:var(--gold);cursor:pointer}
+#vSlideBol .st-ok{color:var(--success-text);font-weight:650}
+#vSlideBol .st-no{color:var(--danger-text);font-weight:650}
+#vSlideBol .st-run{color:var(--gold)}
+.sb-objicon{width:22px;height:22px;transform:rotate(45deg);background:#dc0000;border:2px solid #fff;display:flex;align-items:center;justify-content:center}
+.sb-objicon b{transform:rotate(-45deg);color:#fff;font:700 8px Arial}
+@media (max-width:980px){#vSlideBol .sb-grid{grid-template-columns:1fr}#vSlideBol .sb-hr{position:static}#vSlideBol .sb-cfg{grid-template-columns:1fr}#vSlideBol .sb-cfg>div+div{border-left:0;border-top:1px solid var(--border-subtle)}}
 </style>
 
 </head>
@@ -1939,6 +2000,125 @@ body.rec-carbon .lg-go, body.rec-carbon .sbtn.gold{ color:#15181B }
       <input type="text" id="clvNue" maxlength="8" placeholder="4 a 8 dígitos" style="width:100%;font-family:var(--font-mono);
         background:var(--bg-input);border:1px solid var(--border-default);border-radius:5px;padding:8px 10px;color:var(--text-primary)"></div>
     <button class="sbtn gold" style="width:100%" onclick="cambiarClave()">Actualizar clave</button>
+  </div>
+</div></div>
+
+
+<!-- ===== SLIDE / BOLETÍN (solo administrador) ===== -->
+<div id="vSlideBol" class="view"><div class="sicwrap" style="max-width:1280px">
+  <h1>Slide / Boletín</h1>
+  <p class="lead">Genera el slide de HR y el boletín de resultado en el formato nuevo. Funciona aparte de las demás pestañas: lo que hagas aquí no cambia las operaciones registradas.</p>
+
+  <!-- Configuración: llave + modelo -->
+  <div class="sb-cfg">
+    <div>
+      <div class="sb-tit">🔑 Llave de Claude</div>
+      <div id="sbLlaveBox"></div>
+      <div class="sb-nota">Sirve para leer el HR automáticamente. Para cambiarla se pide la clave.</div>
+    </div>
+    <div>
+      <div class="sb-tit">🧠 Modelo de lectura</div>
+      <select id="sbModelo" class="sb-in" onchange="sbVerModelo()"></select>
+      <div class="sb-nota" id="sbModeloInfo"></div>
+    </div>
+  </div>
+
+  <div class="rp-tabs" style="margin-top:16px">
+    <button type="button" class="rp-tab on" data-sb="una" onclick="sbTab('una')"><span class="ic">📄</span> Una operación</button>
+    <button type="button" class="rp-tab" data-sb="carp" onclick="sbTab('carp')"><span class="ic">📁</span> Carpetas (automático)</button>
+  </div>
+
+  <!-- ===================== UNA OPERACIÓN ===================== -->
+  <div id="sbUna">
+    <div class="sb-grid">
+      <!-- HR -->
+      <div class="scard sb-hr">
+        <h2>1 · Radiograma (HR)</h2>
+        <input type="file" id="sbHrIn" accept="application/pdf,image/*" multiple class="sb-file" onchange="sbCargarHR(this.files)">
+        <div id="sbHrVista" class="sb-hrvista"><div class="sb-vacio">Sube el HR (PDF o imagen) para verlo aquí al lado de los datos.</div></div>
+        <button type="button" class="sbtn gold" style="width:100%;margin-top:10px" id="sbBtnLeer" onclick="sbLeerHR()">✨ Leer el HR con Claude</button>
+        <div class="sb-nota" id="sbLeerEstado"></div>
+      </div>
+      <!-- DATOS -->
+      <div class="scard">
+        <h2>2 · Datos <span class="sb-sub">revisa y corrige antes de generar</span></h2>
+        <div id="sbCampos"></div>
+        <button type="button" class="sbtn" style="margin-top:6px" onclick="sbLimpiarCampos()">↺ Limpiar datos</button>
+      </div>
+    </div>
+
+    <!-- FOTOS -->
+    <div class="scard" style="margin-top:14px">
+      <h2>3 · Fotos de la operación</h2>
+      <input type="file" id="sbFotosIn" accept="image/*" multiple class="sb-file" onchange="sbAgregarFotos(this.files);this.value=''">
+      <div id="sbFotos" class="sb-fotos"></div>
+      <div class="sb-nota">La 1 y la 2 van junto al mapa; la 1, 2 y 3 van en el registro fotográfico. Si hay menos, se repiten.</div>
+    </div>
+
+    <!-- MAPA -->
+    <div class="scard" style="margin-top:14px">
+      <h2>4 · Mapa / esquema de maniobra</h2>
+      <div class="sb-seg" style="margin-bottom:10px">
+        <label><input type="radio" name="sbMapaModo" value="mapa" checked onchange="sbMapaModo()"> Armarlo en el mapa</label>
+        <label><input type="radio" name="sbMapaModo" value="img" onchange="sbMapaModo()"> Subir imagen ya lista</label>
+      </div>
+      <div id="sbMapaUI">
+        <div class="sb-tools">
+          <button type="button" class="sbtn" onclick="sbIrCoord()">📍 Ir a la coordenada</button>
+          <select id="sbCapa" class="sb-in sb-mini" onchange="sbCambiarCapa()">
+            <option value="satelital">Satelital</option><option value="terreno">Terreno</option><option value="calles">Calles</option>
+          </select>
+          <span class="sb-sep"></span>
+          <button type="button" class="sbtn sb-h" data-h="obj" onclick="sbHerr('obj')">◆ OBJ</button>
+          <button type="button" class="sbtn sb-h" data-h="circulo" onclick="sbHerr('circulo')">◯ Círculo</button>
+          <button type="button" class="sbtn sb-h" data-h="flecha" onclick="sbHerr('flecha')">➤ Flecha</button>
+          <select id="sbColor" class="sb-in sb-mini"><option value="rojo">Rojo</option><option value="negro">Negro</option></select>
+          <span class="sb-sep"></span>
+          <button type="button" class="sbtn" onclick="sbBorrarUltimo()">Borrar último</button>
+          <button type="button" class="sbtn" onclick="sbLimpiarObjs()">Limpiar</button>
+        </div>
+        <div class="sb-nota" id="sbHerrAyuda">Mueve y acerca el mapa hasta encuadrar la zona: lo que ves es lo que sale en la diapositiva.</div>
+        <div id="sbMapa" class="sb-mapa"></div>
+      </div>
+      <div id="sbImgUI" style="display:none">
+        <input type="file" id="sbEsqIn" accept="image/*" class="sb-file" onchange="sbCargarEsquema(this.files[0])">
+        <div id="sbEsqVista" class="sb-esq"></div>
+        <label class="sb-chk"><input type="checkbox" id="sbEsqGuardar"> Guardar esta imagen como predeterminada (para próximas operaciones)</label>
+        <div id="sbPredetBox"></div>
+      </div>
+    </div>
+
+    <div class="sbar">
+      <span class="sb-nota" id="sbGenEstado" style="margin:0 auto 0 0"></span>
+      <button type="button" class="sbtn" onclick="sbGenerar('slide')">⬇ Solo slide</button>
+      <button type="button" class="sbtn" onclick="sbGenerar('boletin')">⬇ Solo boletín</button>
+      <button type="button" class="sbtn gold" onclick="sbGenerar('paquete')" title="Carpeta con HR + fotos + SLIDE + BOLETÍN">📦 Generar paquete (.zip)</button>
+    </div>
+  </div>
+
+  <!-- ===================== CARPETAS ===================== -->
+  <div id="sbCarp" style="display:none">
+    <div class="scard">
+      <h2>Carpeta madre con una subcarpeta por operación</h2>
+      <p class="sb-nota" style="margin-bottom:12px">Cada subcarpeta debe tener su HR y sus fotos. El HR se reconoce si su nombre empieza por <b>HR</b> o <b>radiograma</b>, o si es el único PDF. Se lee con Claude, se arma el mapa con la coordenada del HR y se generan el slide y el boletín de cada una. Al final descargas un .zip con una carpeta por operación: <b>HR + fotos + SLIDE + BOLETÍN</b>.</p>
+      <div class="sb-drop" id="sbDrop">
+        <input type="file" id="sbCarpIn" webkitdirectory directory multiple style="display:none" onchange="sbCarpElegida(this.files)">
+        <button type="button" class="sbtn gold" onclick="document.getElementById('sbCarpIn').value='';document.getElementById('sbCarpIn').click()">📁 Elegir la carpeta madre</button>
+        <div class="sb-nota" style="margin-top:8px">o arrástrala y suéltala aquí. En la ventana: <b>un clic</b> sobre la carpeta madre (sin entrar) y pulsa <b>Subir</b>.</div>
+        <div id="sbCarpLista" class="sb-nota" style="margin-top:10px;text-align:left"></div>
+      </div>
+      <div class="sb-tools" style="margin-top:12px">
+        <span class="sb-nota" style="margin:0">Mapa automático:</span>
+        <select id="sbCarpCapa" class="sb-in sb-mini"><option value="satelital">Satelital</option><option value="terreno">Terreno</option><option value="calles">Calles</option></select>
+        <select id="sbCarpZoom" class="sb-in sb-mini"><option>14</option><option>15</option><option selected>16</option><option>17</option></select>
+        <button type="button" class="sbtn gold" id="sbCarpBtn" style="margin-left:auto" onclick="sbProcesarCarpetas()">Procesar carpetas →</button>
+      </div>
+    </div>
+    <div class="scard" id="sbCarpRes" style="margin-top:14px;display:none">
+      <h2>Resultado</h2>
+      <table class="sb-tabla"><thead><tr><th>Carpeta</th><th>Estado</th><th>HR</th><th>Fotos</th><th>Descargar</th></tr></thead><tbody id="sbCarpTb"></tbody></table>
+      <button type="button" class="sbtn gold" id="sbZipBtn" style="margin-top:12px;display:none" onclick="sbDescargarZip()">⬇ Descargar todo (.zip)</button>
+    </div>
   </div>
 </div></div>
 
@@ -5136,7 +5316,7 @@ function logout(){ ROL=null; ACTUAL=null;
 
 const NAVA=[{id:'vIngreso',l:'Nueva operación'},{id:'vResultados',l:'Resultados'},
             {id:'vInforme',l:'Informe'},{id:'vHistorial',l:'Operaciones'},{id:'vReportes',l:'📨 Reportes'}];
-const NAVB=[{id:'vMinuta',l:'Memoria de cálculo',a:1},{id:'vParametros',l:'Parámetros y maquinaria',a:1},
+const NAVB=[{id:'vSlideBol',l:'📑 Slide / Boletín',a:1},{id:'vMinuta',l:'Memoria de cálculo',a:1},{id:'vParametros',l:'Parámetros y maquinaria',a:1},
             {id:'vAdmin',l:'Administración',a:1}];
 function buildNav(){
   document.getElementById('sicLinks').innerHTML =
@@ -5144,7 +5324,7 @@ function buildNav(){
       `<button class="lk ${i.a?'adm':''}" data-g="${i.id}" onclick="go('${i.id}')">${i.l}</button>`).join('');
 }
 function go(id){
-  if(['vMinuta','vParametros','vAdmin'].includes(id) && ROL!=='admin'){ toast('Sección solo del administrador'); return; }
+  if(['vMinuta','vParametros','vAdmin','vSlideBol'].includes(id) && ROL!=='admin'){ toast('Sección solo del administrador'); return; }
   document.querySelectorAll('.view').forEach(v=>v.classList.remove('active'));
   document.getElementById(id).classList.add('active');
   document.querySelectorAll('#sicLinks .lk').forEach(b=>b.classList.toggle('on',b.dataset.g===id));
@@ -5156,6 +5336,7 @@ function go(id){
   if(id==='vReportes' && typeof renderReportes==='function') renderReportes();
   if(id==='vIngreso'){ renderBarraPrecios(); aplicarTemaRecurso(); }
   if(id==='vAdmin')      document.getElementById('clvAct').value=CLAVES.analista;
+  if(id==='vSlideBol' && typeof renderSlideBol==='function') renderSlideBol();
   window.scrollTo(0,0);
 }
 
@@ -7028,6 +7209,713 @@ function horaMilitar(id){
   }
 }
 ['q5Hora','rnHora'].forEach(horaMilitar);
+
+</script>
+
+<script>
+
+/* =====================================================================
+   SLIDE / BOLETÍN  ·  pestaña del administrador
+   Independiente de las demás pestañas. Usa de la página: PLANTILLA (fondos
+   del formato), EJC (paleta), cargarPptxGen(), Leaflet (L) y toast().
+   ===================================================================== */
+
+/* Llave predeterminada del programa (codificada). Para cambiarla se pide la clave del
+   administrador de esta pestaña. Ojo: esto evita que se lea a simple vista, no es cifrado fuerte. */
+const SB_LLAVE_COD = '==g7nuLv0257oNq2vuerF0DouGkA4UTBrUFOzSgYD9XGjm5ZI5MwMeKnNOq/L9oqKnf13BmtV6EerYMOkIFZTDRZl4xDOG5L6kK4vKFhqn9368J48/apH0Cundya2scErJEZ4vTNVtSC4XLK';
+const SB_PIN_H = '1axf275112vyox';
+const SB_SAL = 'EIYM·BRCMI·SB·2026';
+const SB_K_LLAVE='sb_llave_claude', SB_K_MODELO='sb_modelo', SB_K_PREDET='sb_esquema_predet';
+const SB_USD_COP=3300;
+const SB_MODELOS={
+  haiku :{id:'claude-haiku-5-5', n:'Haiku 5.5', i:0.10, o:0.50,
+          d:'El más rápido y casi gratis. Para HR limpios y legibles; con letra borrosa o sellos se equivoca más.'},
+  sonnet:{id:'claude-sonnet-5-5', n:'Sonnet 5.5 (recomendado)', i:2, o:10,
+          d:'Equilibrio calidad/precio. Lee bien la gran mayoría de radiogramas. Uso diario y carpetas.'},
+  opus  :{id:'claude-opus-5-5', n:'Opus 5.5', i:4, o:20,
+          d:'Muy potente. Para escaneos arrugados, torcidos o con sellos, cuando Sonnet deja campos en rojo.'},
+  fable :{id:'claude-fable-5-2', n:'Fable 5.2', i:8, o:40,
+          d:'El más avanzado y caro. Rara vez hace falta; úsalo solo si Opus tampoco lee el documento.'}
+};
+function sbCosto(k){ const m=SB_MODELOS[k], usd=(4600*m.i+1500*m.o)/1e6; return Math.max(1,Math.round(usd*SB_USD_COP)); }
+
+const SB_CAMPOS=[
+  ['operacion_nombre','Nombre de la operación','Ej: 007 JAQUE'],
+  ['fecha_linea_tiempo','Fecha línea de tiempo (título slide)','Ej: 13-06-2026'],
+  ['op_linea_tiempo',"Línea 'OP.' del título del slide",'Ej: OP. “AVISPON 015” (BRCMI)'],
+  ['unidades','Unidades (cadena con /)','EJC/JEMOP/DIV07/...'],
+  ['unidad_corta','Unidad corta','Ej: BRCMI-BIPLI12'],
+  ['enemigo','Enemigo / GAO','Ej: GAO CLAN DEL GOLFO'],
+  ['cuando','Cuándo (fecha y hora)','Ej: 13 06:00 JUN 2026'],
+  ['departamento','Departamento','Ej: Chocó'],
+  ['municipio','Municipio / lugar','Ej: Vereda Guayabal - Quibdó'],
+  ['region','Región','Ej: Pacífica'],
+  ['coordenada','Coordenada (para el mapa)','Ej: LN 5°9\'32" LW 76°40\'21"  o  5.159, -76.672'],
+  ['objetivo','Objetivo (solo slide)','',1],
+  ['hechos','Hechos / relato','',1],
+  ['acciones_subsiguientes','Acciones subsiguientes (una por línea)','',1],
+  ['resultados_material','Resultados / material (una por línea)','',1],
+  ['afectacion','Afectación económica','',1]
+];
+const SB_DEF={
+  operacion_nombre:'', fecha_linea_tiempo:'', op_linea_tiempo:'OP. “” ()',
+  unidades:'EJC/JEMOP/DIV07/DAVAA/CONAT/BRCMI/BR15/', unidad_corta:'', enemigo:'GAO CLAN DEL GOLFO',
+  cuando:'', departamento:'', municipio:'', region:'Pacífica', coordenada:'',
+  objetivo:'CONTRIBUIR AL DEBILITAMIENTO DE LA EXPLOTACIÓN ILÍCITA DE YACIMIENTOS MINEROS EIYM',
+  hechos:'', acciones_subsiguientes:'Se informa a la Fiscalía Seccional.\nTropas sin novedad.',
+  resultados_material:'INTERVENCIÓN\n\nINUTILIZACIÓN', afectacion:''
+};
+const SB_PROMPT=`Eres un asistente que extrae datos de un "Radiograma Único de Reporte de
+Resultados Operacionales" del Ejército Nacional de Colombia (imagen escaneada).
+Devuelve ÚNICAMENTE un objeto JSON válido, sin texto adicional ni \`\`\`.
+Usa exactamente estas claves (si un dato no aparece, deja cadena vacía):
+operacion_nombre, fecha_linea_tiempo, op_linea_tiempo, unidades, unidad_corta,
+enemigo, cuando, departamento, municipio, region, objetivo, hechos,
+acciones_subsiguientes, resultados_material, afectacion, coordenada.
+- "unidades": en la fila "No. RADIOGRAMA", la CADENA DE UNIDADES separada por
+  guiones (empieza por "MDN-" y sigue con COGFM/COEJC/JEMOP/DIV.../BR..., y termina
+  en algo como "-OP-81.1"). OJO: en esa misma fila también está el número largo de
+  PUROS DÍGITOS del radiograma; ESE NO es. Copia la cadena de guiones EXACTAMENTE.
+- "operacion_nombre": el valor del campo "ORDOP. BATALLÓN", tal cual (ej: "007 JAQUE").
+- "op_linea_tiempo": el valor del campo "LÍNEAS DE OPERACIONES", tal cual (ej: "LOE AMAZONIA").
+- "coordenada": la coordenada más importante del hecho, tal cual aparece
+  (ej: "LN 5°9'32\\" LW 76°40'21\\""). Si hay varias, la del OBJETIVO / lugar del hecho.
+- "cuando": fecha y hora del hecho, formato "DD HH:MM MES AAAA".
+- "hechos": redacta un párrafo de relato a partir del RESUMEN (qué unidad, con qué
+  apoyo y qué se hizo: ubicación/intervención/destrucción).
+- "resultados_material": TODO lo intervenido/incautado/destruido, con su cantidad y
+  unidad, del RESUMEN y de la sección RESULTADOS. No omitas ningún ítem. Formato con
+  saltos de línea: encabezado INTERVENCIÓN con sus ítems, luego INUTILIZACIÓN con sus ítems.
+- "afectacion": el párrafo de valoración económica.
+- "acciones_subsiguientes": una acción por línea.
+Además incluye una clave "_confianza": un objeto donde cada campo anterior tenga un
+NÚMERO de 0 a 100 indicando qué tan seguro estás de haberlo leído bien.`;
+
+/* ---------------- estado ---------------- */
+const SB={ hr:[], fotos:[], esquema:null, mapa:null, capa:null, objs:[], capaObjs:null,
+           herr:null, pend:null, iniciado:false, carp:[], carpRes:[] };
+
+function sbLS(k,v){ try{ if(v===undefined) return localStorage.getItem(k); if(v===null) localStorage.removeItem(k); else localStorage.setItem(k,v); }catch(e){ return null; } }
+function sbEsc(s){ return String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'})[c]); }
+function sbToast(m){ if(typeof toast==='function') toast(m); else alert(m); }
+
+/* ---------------- arranque de la vista ---------------- */
+function renderSlideBol(){
+  if(!SB.iniciado){
+    SB.iniciado=true;
+    const sel=document.getElementById('sbModelo');
+    sel.innerHTML=Object.keys(SB_MODELOS).map(k=>`<option value="${k}">${SB_MODELOS[k].n}</option>`).join('');
+    sel.value=sbLS(SB_K_MODELO)||'sonnet';
+    sbVerModelo(); sbPintarLlave(); sbPintarCampos(SB_DEF); sbPintarFotos(); sbPintarPredet(); sbDropInit();
+  }
+  if(document.getElementById('sbMapaUI').style.display!=='none') setTimeout(sbMapaInit,60);
+}
+function sbTab(t){
+  document.querySelectorAll('#vSlideBol .rp-tab').forEach(b=>b.classList.toggle('on',b.dataset.sb===t));
+  document.getElementById('sbUna').style.display=t==='una'?'':'none';
+  document.getElementById('sbCarp').style.display=t==='carp'?'':'none';
+  if(t==='una') setTimeout(sbMapaInit,60);
+}
+
+/* ---------------- llave y modelo ---------------- */
+function sbCod(t){ const b=new TextEncoder().encode(t), o=new Uint8Array(b.length);
+  for(let i=0;i<b.length;i++) o[i]=b[i]^((SB_SAL.charCodeAt(i%SB_SAL.length)*31+i*7)&255);
+  let bin=''; o.forEach(x=>bin+=String.fromCharCode(x)); return btoa(bin).split('').reverse().join(''); }
+function sbDecod(t){ try{ const bin=atob(String(t).split('').reverse().join('')), o=new Uint8Array(bin.length);
+  for(let i=0;i<bin.length;i++) o[i]=bin.charCodeAt(i)^((SB_SAL.charCodeAt(i%SB_SAL.length)*31+i*7)&255);
+  return new TextDecoder().decode(o); }catch(e){ return ''; } }
+function sbHash(s){ let a=0x811c9dc5>>>0, b=5381; for(const ch of s){ const c=ch.charCodeAt(0); a=Math.imul(a^c,16777619)>>>0; b=((b<<5)+b+c)>>>0; } return a.toString(36)+b.toString(36); }
+function sbPinOk(pin){ return sbHash('sb|'+String(pin||'').trim())===SB_PIN_H; }
+// llave en uso: la cambiada en este navegador, o la predeterminada del programa
+function sbLlave(){ const l=sbLS(SB_K_LLAVE); return ((l?sbDecod(l):'')||sbDecod(SB_LLAVE_COD)||'').trim(); }
+function sbPintarLlave(){
+  const box=document.getElementById('sbLlaveBox'), k=sbLlave(), propia=!!sbLS(SB_K_LLAVE);
+  if(SB.paso==='pin'){
+    box.innerHTML=`<div class="sb-fila"><input type="password" id="sbPinIn" class="sb-in" maxlength="8" inputmode="numeric" placeholder="Clave para cambiar la llave"
+      onkeydown="if(event.key==='Enter')sbPinVerificar()">
+      <button class="sbtn gold" onclick="sbPinVerificar()">Entrar</button>
+      <button class="sbtn" onclick="SB.paso=null;sbPintarLlave()">Cancelar</button></div>`;
+    setTimeout(()=>{const e=document.getElementById('sbPinIn'); e&&e.focus();},30); return;
+  }
+  if(SB.paso==='nueva'){
+    box.innerHTML=`<div class="sb-fila"><input type="password" id="sbLlaveIn" class="sb-in" placeholder="Nueva llave: sk-ant-api03-..." autocomplete="off"
+      onkeydown="if(event.key==='Enter')sbGuardarLlave()">
+      <button class="sbtn gold" onclick="sbGuardarLlave()">Guardar</button>
+      <button class="sbtn" onclick="SB.paso=null;sbPintarLlave()">Cancelar</button></div>
+      ${propia?'<button class="sbtn" style="margin-top:6px" onclick="sbQuitarLlave()">Volver a la llave predeterminada del programa</button>':''}`;
+    setTimeout(()=>{const e=document.getElementById('sbLlaveIn'); e&&e.focus();},30); return;
+  }
+  box.innerHTML=k?`<div class="sb-ok"><span class="sb-dot"></span><span style="flex:1">${propia?'Cambiada en este navegador':'Predeterminada del programa'} · ····${sbEsc(k.slice(-4))}</span>
+      <button class="sbtn" onclick="SB.paso='pin';sbPintarLlave()">Cambiar</button></div>`
+    :`<div class="sb-ok"><span class="sb-dot" style="background:var(--danger-text)"></span><span style="flex:1">Sin llave</span>
+      <button class="sbtn gold" onclick="SB.paso='pin';sbPintarLlave()">Poner llave</button></div>`;
+}
+function sbPinVerificar(){
+  const e=document.getElementById('sbPinIn');
+  if(!sbPinOk(e.value)){ e.value=''; sbToast('Clave incorrecta'); return; }
+  SB.paso='nueva'; sbPintarLlave();
+}
+function sbGuardarLlave(){
+  const v=(document.getElementById('sbLlaveIn').value||'').trim();
+  if(!v){ sbToast('Pega la llave primero'); return; }
+  if(!/^sk-ant-/.test(v)) sbToast('Ojo: las llaves de la API de Claude empiezan por sk-ant-api03-');
+  sbLS(SB_K_LLAVE,sbCod(v)); SB.paso=null; sbPintarLlave(); sbToast('Llave cambiada en este navegador');
+}
+function sbQuitarLlave(){ sbLS(SB_K_LLAVE,null); SB.paso=null; sbPintarLlave(); sbToast('Se volvió a la llave predeterminada del programa'); }
+function sbVerModelo(){
+  const k=document.getElementById('sbModelo').value; sbLS(SB_K_MODELO,k);
+  document.getElementById('sbModeloInfo').innerHTML=`<span class="sb-precio">~$${sbCosto(k).toLocaleString('es-CO')} COP/doc.</span> ${sbEsc(SB_MODELOS[k].d)}`;
+}
+
+/* ---------------- campos ---------------- */
+function sbPintarCampos(d,conf){
+  conf=conf||{};
+  document.getElementById('sbCampos').innerHTML=SB_CAMPOS.map(([k,l,ph,larga])=>{
+    const c=conf[k]; let badge='', cls='';
+    if(typeof c==='number'){ const t=c>=85?'a':c>=60?'m':'b'; badge=`<span class="sb-conf ${t}">${Math.round(c)}%</span>`; cls=t==='b'?'c-b':t==='m'?'c-m':''; }
+    const v=sbEsc(d[k]==null?'':d[k]);
+    const inp=larga?`<textarea id="sbF_${k}" class="sb-in ${cls}" rows="${k==='hechos'?6:4}" placeholder="${sbEsc(ph)}">${v}</textarea>`
+                   :`<input id="sbF_${k}" class="sb-in ${cls}" value="${v}" placeholder="${sbEsc(ph)}">`;
+    return `<div class="sb-campo"><label>${l}${ph&&!larga?' <i>— '+sbEsc(ph)+'</i>':''}${badge}</label>${inp}</div>`;
+  }).join('');
+}
+function sbDatos(){ const d={}; SB_CAMPOS.forEach(([k])=>{ const e=document.getElementById('sbF_'+k); d[k]=e?e.value:''; }); return d; }
+function sbLimpiarCampos(){ if(confirm('¿Borrar los datos escritos?')) sbPintarCampos(SB_DEF); }
+
+/* ---------------- HR ---------------- */
+function sbCargarHR(files){
+  SB.hr=[...files||[]];
+  const v=document.getElementById('sbHrVista');
+  if(!SB.hr.length){ v.innerHTML='<div class="sb-vacio">Sube el HR (PDF o imagen).</div>'; return; }
+  v.innerHTML='';
+  SB.hr.forEach(f=>{
+    const u=URL.createObjectURL(f);
+    if(f.type==='application/pdf'||/\.pdf$/i.test(f.name)){ const i=document.createElement('iframe'); i.src=u; i.style.minHeight='100%'; v.appendChild(i); }
+    else { const im=document.createElement('img'); im.src=u; v.appendChild(im); }
+  });
+  document.getElementById('sbLeerEstado').textContent='';
+}
+async function sbLeerHR(){
+  if(!SB.hr.length){ sbToast('Primero sube el HR'); return; }
+  if(!sbLlave()){ sbToast('Guarda primero la llave de Claude (arriba)'); return; }
+  const b=document.getElementById('sbBtnLeer'), est=document.getElementById('sbLeerEstado');
+  b.disabled=true; b.textContent='Leyendo… (puede tardar un minuto)'; est.textContent='';
+  try{
+    const r=await sbClaudeLeer(SB.hr, document.getElementById('sbModelo').value);
+    const d=Object.assign({},SB_DEF); for(const k in SB_DEF) if(r.datos[k]) d[k]=r.datos[k];
+    sbPintarCampos(d, r.conf);
+    est.innerHTML=`Leído con ${sbEsc(SB_MODELOS[document.getElementById('sbModelo').value].n)}. <b>Revisa los campos</b>, sobre todo los marcados en rojo o amarillo.`;
+    if(d.coordenada) sbIrCoord(true);
+  }catch(e){ est.innerHTML='<span style="color:var(--danger-text)">No se pudo leer: '+sbEsc(e.message||e)+'</span>'; }
+  b.disabled=false; b.textContent='✨ Leer el HR con Claude';
+}
+
+function sbB64(file){ return new Promise((ok,ko)=>{ const r=new FileReader(); r.onload=()=>ok(String(r.result).split(',')[1]); r.onerror=ko; r.readAsDataURL(file); }); }
+async function sbBloque(file){
+  if(file.type==='application/pdf'||/\.pdf$/i.test(file.name))
+    return {type:'document',source:{type:'base64',media_type:'application/pdf',data:await sbB64(file)}};
+  const im=await sbImg(file,2200);
+  return {type:'image',source:{type:'base64',media_type:'image/jpeg',data:im.url.split(',')[1]}};
+}
+async function sbClaudeLeer(files, modeloKey){
+  const content=[{type:'text',text:SB_PROMPT}];
+  for(const f of files) content.push(await sbBloque(f));
+  const resp=await fetch('https://api.anthropic.com/v1/messages',{method:'POST',
+    headers:{'content-type':'application/json','x-api-key':sbLlave(),'anthropic-version':'2023-06-01',
+             'anthropic-dangerous-direct-browser-access':'true'},
+    body:JSON.stringify({model:SB_MODELOS[modeloKey].id,max_tokens:8000,messages:[{role:'user',content}]})});
+  const j=await resp.json().catch(()=>({}));
+  if(!resp.ok){
+    const m=(j.error&&j.error.message)||('HTTP '+resp.status);
+    if(resp.status===401) throw new Error('la llave no es válida ('+m+')');
+    throw new Error(m);
+  }
+  let raw=(j.content||[]).filter(c=>c.type==='text').map(c=>c.text).join('').trim();
+  raw=raw.replace(/^```(?:json)?/,'').replace(/```$/,'').trim();
+  const a=raw.indexOf('{'), z=raw.lastIndexOf('}');
+  const data=JSON.parse(raw.slice(a,z+1));
+  const datos={}; for(const k in SB_DEF){ let v=data[k]; if(Array.isArray(v)) v=v.join('\n'); if(v!=null&&v!=='') datos[k]=String(v); }
+  return {datos, conf:(data._confianza&&typeof data._confianza==='object')?data._confianza:{}};
+}
+
+/* ---------------- imágenes ---------------- */
+function sbCargarImagen(src){ return new Promise((ok,ko)=>{ const i=new Image(); i.onload=()=>ok(i); i.onerror=()=>ko(new Error('imagen')); i.src=src; }); }
+async function sbImg(fileOrUrl,max){
+  max=max||1600;
+  const src=typeof fileOrUrl==='string'?fileOrUrl:URL.createObjectURL(fileOrUrl);
+  const i=await sbCargarImagen(src);
+  let w=i.naturalWidth,h=i.naturalHeight; const s=Math.min(1,max/Math.max(w,h)); w=Math.round(w*s); h=Math.round(h*s);
+  const c=document.createElement('canvas'); c.width=w; c.height=h; const x=c.getContext('2d');
+  x.fillStyle='#fff'; x.fillRect(0,0,w,h); x.drawImage(i,0,0,w,h);
+  return {url:c.toDataURL('image/jpeg',0.88), w, h};
+}
+// recorta al aspecto de la caja (llenar sin deformar)
+async function sbCover(im,bw,bh){
+  const i=await sbCargarImagen(im.url), r=bw/bh; let sw=im.w, sh=im.h, sx=0, sy=0;
+  if(sw/sh>r){ sw=sh*r; sx=(im.w-sw)/2; } else { sh=sw/r; sy=(im.h-sh)/2; }
+  const W=Math.min(1600,Math.round(sw)), H=Math.round(W/r);
+  const c=document.createElement('canvas'); c.width=W; c.height=H; c.getContext('2d').drawImage(i,sx,sy,sw,sh,0,0,W,H);
+  return c.toDataURL('image/jpeg',0.88);
+}
+// cabe completa dentro de la caja (sin recortar), centrada
+function sbContain(im,x,y,w,h){ const r=Math.min(w/im.w,h/im.h), W=im.w*r, H=im.h*r; return {x:x+(w-W)/2,y:y+(h-H)/2,w:W,h:H}; }
+
+/* ---------------- fotos ---------------- */
+async function sbAgregarFotos(files){
+  for(const f of [...files||[]]){ try{ const im=await sbImg(f); im.file=f; SB.fotos.push(im); }catch(e){} }
+  sbPintarFotos();
+}
+function sbPintarFotos(){
+  document.getElementById('sbFotos').innerHTML=SB.fotos.map((f,i)=>
+    `<div class="sb-foto"><img src="${f.url}"><span>${i+1}</span><button title="Quitar" onclick="SB.fotos.splice(${i},1);sbPintarFotos()">✕</button></div>`).join('')
+    || '<div class="sb-nota">Aún no hay fotos.</div>';
+}
+
+/* ---------------- mapa ---------------- */
+const SB_CAPAS={
+  satelital:'https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}',
+  terreno:'https://server.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer/tile/{z}/{y}/{x}',
+  calles:'https://tile.openstreetmap.org/{z}/{x}/{y}.png'
+};
+function sbMapaModo(){
+  const m=document.querySelector('input[name=sbMapaModo]:checked').value;
+  document.getElementById('sbMapaUI').style.display=m==='mapa'?'':'none';
+  document.getElementById('sbImgUI').style.display=m==='img'?'':'none';
+  if(m==='mapa') setTimeout(sbMapaInit,60);
+}
+function sbMapaInit(){
+  if(typeof L==='undefined') return;
+  const el=document.getElementById('sbMapa'); if(!el||!el.offsetWidth) return;
+  if(SB.mapa){ SB.mapa.invalidateSize(); return; }
+  SB.mapa=L.map(el,{zoomControl:true}).setView([5.159,-76.6725],15);
+  SB.capa=L.tileLayer(SB_CAPAS.satelital,{maxZoom:19,attribution:'Esri'}).addTo(SB.mapa);
+  SB.capaObjs=L.layerGroup().addTo(SB.mapa);
+  SB.mapa.on('click',sbMapaClick);
+  if(typeof ResizeObserver!=='undefined') new ResizeObserver(()=>SB.mapa&&SB.mapa.invalidateSize()).observe(el);
+  const c=document.getElementById('sbF_coordenada'); if(c&&c.value) sbIrCoord(true);
+}
+function sbCambiarCapa(){ if(!SB.mapa) return; const k=document.getElementById('sbCapa').value;
+  SB.capa.setUrl(SB_CAPAS[k]); }
+function sbParseCoord(t){
+  if(!t) return null; t=String(t).trim();
+  let m=t.match(/(-?\d+\.\d+)\s*[,; ]\s*(-?\d+\.\d+)/); if(m) return [parseFloat(m[1]),parseFloat(m[2])];
+  const re=/(?:L?([NSEWO]))?\s*(\d{1,3})\s*[°º:]\s*(\d{1,2})\s*['’:]?\s*(\d{1,2}(?:[.,]\d+)?)?\s*["”]?\s*(?:L?([NSEWO]))?/gi;
+  const vals=[]; let x;
+  while((x=re.exec(t))&&vals.length<2){ if(!x[2]) continue;
+    const dec=+x[2]+(+x[3])/60+(x[4]?parseFloat(x[4].replace(',','.')):0)/3600; vals.push([dec,((x[1]||x[5]||'')+'').toUpperCase()]); }
+  if(vals.length<2) return null;
+  let lat=null,lon=null;
+  vals.forEach(([d,h])=>{ if(h==='N'||h==='S') lat=h==='S'?-d:d; else if(h==='E'||h==='W'||h==='O') lon=(h==='W'||h==='O')?-d:d; });
+  if(lat===null) lat=vals[0][0]; if(lon===null) lon=-vals[1][0];
+  return [lat,lon];
+}
+function sbIrCoord(silencio){
+  const c=sbParseCoord((document.getElementById('sbF_coordenada')||{}).value);
+  if(!c){ if(!silencio) sbToast('No entiendo la coordenada del campo "Coordenada"'); return; }
+  if(!SB.mapa){ sbMapaInit(); if(!SB.mapa) return; }
+  SB.mapa.setView(c,16);
+  if(!SB.objs.length){ SB.objs.push({tipo:'obj',lat:c[0],lng:c[1]}); sbPintarObjs(); }
+}
+function sbHerr(h){
+  SB.herr=SB.herr===h?null:h; SB.pend=null;
+  document.querySelectorAll('#vSlideBol .sb-h').forEach(b=>b.classList.toggle('on',b.dataset.h===SB.herr));
+  document.getElementById('sbHerrAyuda').textContent=
+    SB.herr==='obj'?'Haz clic en el mapa donde va el OBJ.':
+    SB.herr==='circulo'?'Clic en el centro del círculo y luego clic en el borde.':
+    SB.herr==='flecha'?'Clic donde empieza la flecha y luego clic donde termina.':
+    'Mueve y acerca el mapa hasta encuadrar la zona: lo que ves es lo que sale en la diapositiva.';
+}
+function sbMapaClick(e){
+  if(!SB.herr) return; const p=e.latlng, col=document.getElementById('sbColor').value;
+  if(SB.herr==='obj'){ SB.objs.push({tipo:'obj',lat:p.lat,lng:p.lng}); }
+  else if(!SB.pend){ SB.pend=p; sbToast(SB.herr==='circulo'?'Ahora clic en el borde':'Ahora clic donde termina'); return; }
+  else if(SB.herr==='circulo'){ SB.objs.push({tipo:'circulo',lat:SB.pend.lat,lng:SB.pend.lng,rlat:p.lat,rlng:p.lng,color:col}); SB.pend=null; }
+  else if(SB.herr==='flecha'){ SB.objs.push({tipo:'flecha',lat1:SB.pend.lat,lng1:SB.pend.lng,lat2:p.lat,lng2:p.lng,color:col}); SB.pend=null; }
+  sbPintarObjs();
+}
+function sbPintarObjs(){
+  if(!SB.capaObjs) return; SB.capaObjs.clearLayers();
+  SB.objs.forEach(o=>{
+    const hex=o.color==='negro'?'#000':'#ff2828';
+    if(o.tipo==='obj') L.marker([o.lat,o.lng],{icon:L.divIcon({className:'',html:'<div class="sb-objicon"><b>OBJ</b></div>',iconSize:[22,22],iconAnchor:[11,11]})}).addTo(SB.capaObjs);
+    if(o.tipo==='circulo') L.circle([o.lat,o.lng],{radius:SB.mapa.distance([o.lat,o.lng],[o.rlat,o.rlng]),color:hex,weight:4,fill:false}).addTo(SB.capaObjs);
+    if(o.tipo==='flecha'){
+      L.polyline([[o.lat1,o.lng1],[o.lat2,o.lng2]],{color:hex,weight:5}).addTo(SB.capaObjs);
+      const a=SB.mapa.latLngToLayerPoint([o.lat1,o.lng1]), b=SB.mapa.latLngToLayerPoint([o.lat2,o.lng2]), ang=Math.atan2(b.y-a.y,b.x-a.x);
+      const P=(d,t)=>SB.mapa.layerPointToLatLng(L.point(b.x-22*Math.cos(ang+t),b.y-22*Math.sin(ang+t)));
+      L.polygon([[o.lat2,o.lng2],P(0,0.45),P(0,-0.45)],{color:hex,fillColor:hex,fillOpacity:1,weight:1}).addTo(SB.capaObjs);
+    }
+  });
+}
+function sbBorrarUltimo(){ SB.objs.pop(); sbPintarObjs(); }
+function sbLimpiarObjs(){ SB.objs=[]; sbPintarObjs(); }
+
+// --- pantallazo del mapa (teselas → lienzo), igual al generador anterior ---
+function sbDeg2px(lat,lon,z){ const n=Math.pow(2,z)*256, r=lat*Math.PI/180;
+  return [(lon+180)/360*n, (1-Math.log(Math.tan(r)+1/Math.cos(r))/Math.PI)/2*n]; }
+function sbTesela(url){ return new Promise(ok=>{ const i=new Image(); i.crossOrigin='anonymous';
+  const t=setTimeout(()=>ok(null),9000); i.onload=()=>{clearTimeout(t);ok(i);}; i.onerror=()=>{clearTimeout(t);ok(null);}; i.src=url; }); }
+async function sbPantallazo(lat,lon,zoom,capa,objs,W,H){
+  W=W||1300; H=H||820; zoom=Math.round(zoom);
+  const c=document.createElement('canvas'); c.width=W; c.height=H; const x=c.getContext('2d');
+  x.fillStyle='#46604e'; x.fillRect(0,0,W,H);
+  const [cx,cy]=sbDeg2px(lat,lon,zoom), left=cx-W/2, top=cy-H/2, n=Math.pow(2,zoom), tpl=SB_CAPAS[capa]||SB_CAPAS.satelital;
+  const tareas=[]; let fallas=0, total=0;
+  for(let tx=Math.floor(left/256); tx<=Math.floor((left+W)/256); tx++)
+    for(let ty=Math.floor(top/256); ty<=Math.floor((top+H)/256); ty++){
+      if(ty<0||ty>=n) continue; total++;
+      const url=tpl.replace('{z}',zoom).replace('{x}',((tx%n)+n)%n).replace('{y}',ty);
+      tareas.push(sbTesela(url).then(im=>{ if(im) x.drawImage(im,Math.round(tx*256-left),Math.round(ty*256-top)); else fallas++; }));
+    }
+  await Promise.all(tareas);
+  const P=(la,lo)=>{ const [px,py]=sbDeg2px(la,lo,zoom); return [px-left,py-top]; };
+  (objs||[]).forEach(o=>{
+    const col=o.color==='negro'?'#000':'#ff2828';
+    if(o.tipo==='obj'){ const [a,b]=P(o.lat,o.lng), s=18;
+      x.beginPath(); x.moveTo(a,b-s); x.lineTo(a+s,b); x.lineTo(a,b+s); x.lineTo(a-s,b); x.closePath();
+      x.fillStyle='#dc0000'; x.fill(); x.lineWidth=2.5; x.strokeStyle='#fff'; x.stroke();
+      x.fillStyle='#fff'; x.font='bold 12px Arial'; x.textAlign='center'; x.textBaseline='middle'; x.fillText('OBJ',a,b+1); }
+    if(o.tipo==='circulo'){ const [a,b]=P(o.lat,o.lng), [c2,d2]=P(o.rlat,o.rlng), r=Math.max(12,Math.hypot(c2-a,d2-b));
+      x.beginPath(); x.arc(a,b,r,0,Math.PI*2); x.lineWidth=4; x.strokeStyle=col; x.stroke(); }
+    if(o.tipo==='flecha'){ const [a,b]=P(o.lat1,o.lng1), [c2,d2]=P(o.lat2,o.lng2), ang=Math.atan2(d2-b,c2-a);
+      x.beginPath(); x.moveTo(a,b); x.lineTo(c2,d2); x.lineWidth=5; x.strokeStyle=col; x.stroke();
+      x.beginPath(); x.moveTo(c2,d2); x.lineTo(c2-24*Math.cos(ang-0.45),d2-24*Math.sin(ang-0.45)); x.lineTo(c2-24*Math.cos(ang+0.45),d2-24*Math.sin(ang+0.45)); x.closePath(); x.fillStyle=col; x.fill(); }
+  });
+  // norte
+  x.save(); x.translate(W-46,56); x.fillStyle='rgba(0,0,0,.55)'; x.beginPath(); x.arc(0,0,30,0,Math.PI*2); x.fill();
+  x.fillStyle='#fff'; x.beginPath(); x.moveTo(0,-20); x.lineTo(9,10); x.lineTo(0,4); x.lineTo(-9,10); x.closePath(); x.fill();
+  x.font='bold 12px Arial'; x.textAlign='center'; x.fillText('N',0,24); x.restore();
+  // pie
+  x.fillStyle='rgba(0,0,0,.8)'; x.fillRect(0,H-26,W,26); x.fillStyle='#fff'; x.font='14px Arial'; x.textAlign='left'; x.textBaseline='middle';
+  x.fillText(`OBJ  ${lat.toFixed(5)}, ${lon.toFixed(5)}   |   ${capa==='calles'?'© OpenStreetMap':'Imagery: Esri'}`,10,H-13);
+  let url;
+  try{ url=c.toDataURL('image/jpeg',0.9); }catch(e){ return sbMapaSinConexion(lat,lon,W,H); }
+  if(total && fallas===total) return sbMapaSinConexion(lat,lon,W,H);
+  return {url,w:W,h:H};
+}
+function sbMapaSinConexion(lat,lon,W,H){
+  const c=document.createElement('canvas'); c.width=W; c.height=H; const x=c.getContext('2d');
+  x.fillStyle='#46604e'; x.fillRect(0,0,W,H); x.fillStyle='#fff'; x.font='26px Arial'; x.textAlign='center';
+  x.fillText('(No se pudo descargar el mapa)',W/2,H/2-20); x.fillText(`Coordenada: ${lat.toFixed(5)}, ${lon.toFixed(5)}`,W/2,H/2+20);
+  return {url:c.toDataURL('image/jpeg',0.9),w:W,h:H};
+}
+
+/* ---------------- esquema subido / predeterminado ---------------- */
+async function sbCargarEsquema(f){
+  if(!f) return; SB.esquema=await sbImg(f,1600);
+  document.getElementById('sbEsqVista').innerHTML=`<img src="${SB.esquema.url}">`;
+}
+function sbPintarPredet(){
+  const p=sbLS(SB_K_PREDET), box=document.getElementById('sbPredetBox');
+  box.innerHTML=p?`<label class="sb-chk"><input type="checkbox" id="sbUsarPredet" checked> Usar la imagen predeterminada guardada si no subo otra</label>
+     <img src="${p}" style="max-height:110px;border-radius:6px;margin-top:6px;border:1px solid var(--border-default)">
+     <div><button class="sbtn" style="margin-top:6px" onclick="sbLS(SB_K_PREDET,null);sbPintarPredet()">Quitar predeterminada</button></div>`:'';
+}
+
+/* ---------------- generar (una operación) ---------------- */
+async function sbMapaParaGenerar(){
+  const m=document.querySelector('input[name=sbMapaModo]:checked').value;
+  if(m==='img'){
+    if(SB.esquema){
+      if(document.getElementById('sbEsqGuardar').checked){ try{ sbLS(SB_K_PREDET,SB.esquema.url); sbPintarPredet(); }catch(e){ sbToast('La imagen es muy pesada para guardarla como predeterminada'); } }
+      return SB.esquema;
+    }
+    const p=sbLS(SB_K_PREDET), u=document.getElementById('sbUsarPredet');
+    if(p&&u&&u.checked){ const i=await sbCargarImagen(p); return {url:p,w:i.naturalWidth,h:i.naturalHeight}; }
+    return null;
+  }
+  if(!SB.mapa) return null;
+  const c=SB.mapa.getCenter();
+  return sbPantallazo(c.lat,c.lng,SB.mapa.getZoom(),document.getElementById('sbCapa').value,SB.objs);
+}
+async function sbGenerar(cual){
+  const est=document.getElementById('sbGenEstado'), d=sbDatos();
+  if(!d.operacion_nombre.trim() && !confirm('La operación no tiene nombre. ¿Generar de todas formas?')) return;
+  if(cual==='paquete' && !SB.hr.length && !confirm('No has subido el HR: el paquete saldría sin él. ¿Seguir?')) return;
+  est.textContent='Preparando…';
+  try{
+    await cargarPptxGen();
+    est.textContent='Armando el mapa…';
+    const mapa=await sbMapaParaGenerar();
+    const nom=sbSlug(d.operacion_nombre);
+    if(cual==='paquete'){
+      await sbCargarJSZip();
+      est.textContent='Generando slide y boletín…';
+      const slide=await sbArmarSlide(d,mapa,SB.fotos).write({outputType:'blob'});
+      const bol=await sbArmarBoletin(d,mapa,SB.fotos).write({outputType:'blob'});
+      est.textContent='Armando el paquete…';
+      const blob=await sbPaquete(nom,SB.hr,SB.fotos.map((f,i)=>f.file||sbDataBlob(f.url,`foto_${i+1}.jpg`)),mapa,
+                                {nombre:`SLIDE_${nom}.pptx`,blob:slide},{nombre:`BOLETIN_${nom}.pptx`,blob:bol});
+      sbBajarBlob(blob,`${nom}.zip`);
+    }else{
+      if(cual!=='boletin'){ est.textContent='Generando el slide…'; await sbArmarSlide(d,mapa,SB.fotos).writeFile({fileName:`SLIDE_${nom}.pptx`}); }
+      if(cual!=='slide'){ est.textContent='Generando el boletín…'; await sbArmarBoletin(d,mapa,SB.fotos).writeFile({fileName:`BOLETIN_${nom}.pptx`}); }
+    }
+    est.textContent='Listo: revisa tus descargas.'; sbToast('Descargado');
+  }catch(e){ console.error(e); est.textContent='Error: '+(e.message||e); sbToast('No se pudo generar: '+(e.message||e)); }
+}
+// dataURL -> archivo
+function sbDataBlob(url,nombre){ const [h,b]=url.split(','), bin=atob(b), u=new Uint8Array(bin.length);
+  for(let i=0;i<bin.length;i++) u[i]=bin.charCodeAt(i); const f=new Blob([u],{type:(h.match(/data:([^;]+)/)||[])[1]||'image/jpeg'}); f.name=nombre; return f; }
+// paquete de envío: CARPETA/ HR + fotos/ (fotos + mapa) + SLIDE + BOLETÍN
+async function sbPaquete(nom,hrs,fotos,mapa,slide,bol,zipExterno){
+  const z=zipExterno||new JSZip(), f=z.folder(nom);
+  (hrs||[]).forEach(h=>f.file(h.name,h));
+  const ff=f.folder('fotos');
+  (fotos||[]).forEach((x,i)=>ff.file(x.name||`foto_${i+1}.jpg`,x));
+  if(mapa&&mapa.url) ff.file('MAPA_ESQUEMA.jpg',sbDataBlob(mapa.url,'MAPA_ESQUEMA.jpg'));
+  f.file(slide.nombre,slide.blob); f.file(bol.nombre,bol.blob);
+  return zipExterno?null:z.generateAsync({type:'blob'});
+}
+function sbSlug(s){ return (String(s||'OPERACION').normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[^A-Za-z0-9]+/g,'_').replace(/^_|_$/g,'')||'OPERACION').toUpperCase(); }
+
+/* =====================================================================
+   ARMADO DE LOS POWERPOINT (formato nuevo: fondos PLANTILLA + paleta EJC)
+   ===================================================================== */
+const SB_C={ vo:'143E34', ol:'5E7759', me:'89BBA9', ar:'D0D0B6', cl:'EEEEE4', ca:'6A4E40', ro:'AC0000', ne:'000000', tx:'1E1E1E', bl:'FFFFFF' };
+const SB_TIT='Arial Black', SB_TXT='Arial';
+
+function sbLineas(v){ if(Array.isArray(v)) return v.map(String); const l=String(v||'').replace(/\r\n/g,'\n').split('\n'); while(l.length>1&&!l[l.length-1].trim()) l.pop(); return l; }
+// tamaño de letra mayor (entre min y max) con el que el texto cabe en la caja
+function sbPt(lines,w,h,max,min,marg){
+  marg=marg==null?0.3:marg; const wi=Math.max(0.5,w-marg), hi=Math.max(0.3,h-marg*0.6); let pt=max;
+  while(pt>min){ const cpl=Math.max(1,Math.floor(wi*72/(pt*0.53)));
+    const n=lines.reduce((s,l)=>s+Math.max(1,Math.ceil(l.length/cpl)),0);
+    if(n*pt*1.2/72<=hi) break; pt-=0.5; }
+  return Math.max(pt,min);
+}
+function sbNueva(titulo){
+  const p=new PptxGenJS(); p.layout='LAYOUT_WIDE'; p.author='ASISTENTE EIYM · BRCMI'; p.company='Ejército Nacional'; p.title=titulo; return p;
+}
+function sbFondo(s,k){ if(typeof PLANTILLA!=='undefined'&&PLANTILLA[k]) s.background={data:PLANTILLA[k]}; }
+function sbT(s,t,x,y,w,h,o){ s.addText(t,Object.assign({x,y,w,h,margin:0,fontFace:SB_TXT,color:SB_C.tx,valign:'top',isTextBox:true},o||{})); }
+function sbTitulo(s,t,size){ sbT(s,t,1.75,0.2,11.1,1.15,{fontFace:SB_TIT,fontSize:size||24,color:SB_C.ne,valign:'middle'}); }
+function sbContenido(p,t){ const s=p.addSlide(); sbFondo(s,'contenido'); if(t) sbTitulo(s,t); return s; }
+function sbPortada(p,d){
+  const s=p.addSlide(); sbFondo(s,'portada');
+  const nom=`OPERACIÓN “${(d.operacion_nombre||'').trim()}”`;
+  if(d.unidad_corta) sbT(s,d.unidad_corta.toUpperCase(),0.5,1.86,5.9,0.38,{fontFace:SB_TIT,fontSize:14,color:SB_C.ro,charSpacing:2});
+  sbT(s,nom,0.5,2.26,5.9,0.95,{fontFace:SB_TIT,fontSize:sbPt([nom],5.9,0.95,30,18,0),color:SB_C.ne,valign:'middle'});
+  sbT(s,'Contra la explotación ilícita de yacimientos mineros',0.5,3.2,5.9,0.62,{fontSize:16,bold:true,color:SB_C.vo});
+  s.addShape(p.ShapeType.line,{x:0.5,y:3.95,w:3.2,h:0,line:{color:SB_C.ro,width:2.5}});
+  const lugar=[d.municipio,d.departamento].filter(Boolean).join(', ');
+  const det=[d.cuando,lugar].filter(x=>x&&x.trim());
+  if(det.length) sbT(s,det.map((t,i)=>({text:t,options:{breakLine:i<det.length-1}})),0.5,4.12,5.9,1.2,{fontSize:14,color:SB_C.tx,lineSpacingMultiple:1.15});
+}
+function sbSeparador(p,n,t){
+  const s=p.addSlide(); sbFondo(s,'separador');
+  sbT(s,String(n).padStart(2,'0'),0.46,1.72,1.4,0.6,{fontFace:SB_TIT,fontSize:28,color:SB_C.ro,valign:'bottom'});
+  sbT(s,t,0.46,2.36,5.85,1.08,{fontFace:SB_TIT,fontSize:sbPt([t],5.85,1.08,28,18,0),color:SB_C.ne,valign:'bottom'});
+}
+// tarjeta: encabezado verde oscuro con hexágono rojo + cuerpo arena claro
+function sbTarjeta(p,s,x,y,w,h,et,cuerpo,max,o){
+  o=o||{}; const hd=0.36, lines=sbLineas(cuerpo);
+  s.addShape(p.ShapeType.rect,{x,y,w,h:hd,fill:{color:SB_C.vo},line:{color:SB_C.vo,width:0}});
+  s.addShape(p.ShapeType.hexagon,{x:x+0.1,y:y+0.07,w:0.25,h:hd-0.14,fill:{color:SB_C.ro},line:{color:SB_C.ro,width:0}});
+  sbT(s,et,x+0.45,y,w-0.55,hd,{fontSize:12,bold:true,color:SB_C.bl,valign:'middle'});
+  s.addShape(p.ShapeType.rect,{x,y:y+hd,w,h:h-hd,fill:{color:SB_C.cl},line:{color:SB_C.cl,width:0}});
+  const pt=sbPt(lines,w,h-hd,max||14,9,0.3);
+  const runs=lines.map((t,i)=>({text:t,options:{breakLine:i<lines.length-1,bold:!!(o.negritaEnc&&/^[A-ZÁÉÍÓÚÑ ]{4,}$/.test(t.trim()))}}));
+  s.addText(runs,{x:x+0.12,y:y+hd+0.08,w:w-0.24,h:h-hd-0.16,margin:0,fontFace:SB_TXT,fontSize:pt,color:SB_C.tx,valign:'top',align:o.just?'justify':'left',isTextBox:true});
+}
+async function sbFoto(s,im,x,y,w,h,modo){
+  if(!im){ s.addShape('rect',{x,y,w,h,fill:{color:SB_C.ar},line:{color:SB_C.vo,width:1.5}}); return; }
+  if(modo==='cover'){ s.addImage({data:await sbCover(im,w,h),x,y,w,h,line:{color:SB_C.vo,width:1.5}}); }
+  else { s.addShape('rect',{x,y,w,h,fill:{color:'F4F4EC'},line:{color:SB_C.vo,width:1.5}});
+         const b=sbContain(im,x+0.04,y+0.04,w-0.08,h-0.08); s.addImage({data:im.url,x:b.x,y:b.y,w:b.w,h:b.h}); }
+}
+function sbFotoN(fotos,i){ return fotos&&fotos.length?fotos[i%fotos.length]:null; }
+
+/* ---- SLIDE HR ---- */
+async function sbArmarSlideAsync(d,mapa,fotos){
+  const p=sbNueva('Slide HR · '+(d.operacion_nombre||''));
+  sbFondo(p.addSlide(),'portadaHeroes'); sbFondo(p.addSlide(),'compromiso');
+  sbPortada(p,d);
+  // datos
+  { const s=sbContenido(p,null);
+    const tl=['OPERACIÓN CONTRA LA EXPLOTACIÓN ILÍCITA DE YACIMIENTOS MINEROS',
+              `EN LÍNEA DE TIEMPO 24 HORAS (${d.fecha_linea_tiempo||''})`, d.op_linea_tiempo||''];
+    sbT(s,tl.map((t,i)=>({text:t,options:{breakLine:i<2}})),1.75,0.2,11.1,1.15,{fontFace:SB_TIT,fontSize:sbPt(tl,11.1,1.15,18,12,0),color:SB_C.ne,valign:'middle'});
+    let y=1.5; const X=0.55, W=5.6;
+    [['UNIDADES',d.unidades,1.0],['ENEMIGO',d.enemigo,0.95],['OBJETIVO',d.objetivo,1.45],
+     ['REGIÓN',[`Región: ${d.region||''}`,`Municipio: ${d.municipio||''}`,`Departamento: ${d.departamento||''}`],1.5]]
+      .forEach(([e,c,h])=>{ sbTarjeta(p,s,X,y,W,h,e,c,14); y+=h+0.15; });
+    sbTarjeta(p,s,6.35,1.5,6.5,5.35,'CONCLUSIÓN',`${d.cuando||''} ${d.hechos||''}`.trim(),16,{just:true});
+  }
+  // esquema de maniobra
+  { const s=sbContenido(p,'ESQUEMA DE MANIOBRA');
+    await sbFoto(s,mapa,0.55,1.5,8.45,5.35,'cover');
+    await sbFoto(s,sbFotoN(fotos,0),9.2,1.5,3.65,2.6,'contain');
+    await sbFoto(s,sbFotoN(fotos,1),9.2,4.25,3.65,2.6,'contain');
+  }
+  sbFondo(p.addSlide(),'cierre');
+  return p;
+}
+
+/* ---- BOLETÍN ---- */
+async function sbArmarBoletinAsync(d,mapa,fotos){
+  const p=sbNueva('Boletín · '+(d.operacion_nombre||''));
+  const TT='EXPLOTACIÓN ILÍCITA DE YACIMIENTOS MINEROS';
+  sbFondo(p.addSlide(),'portadaHeroes'); sbFondo(p.addSlide(),'compromiso');
+  sbPortada(p,d);
+  // agenda
+  { const s=sbContenido(p,'AGENDA');
+    ['BOLETÍN DE RESULTADO OPERACIONAL','REGISTRO FOTOGRÁFICO'].forEach((t,i)=>{ const y=2.5+i*1.65;
+      s.addShape(p.ShapeType.hexagon,{x:2.2,y,w:1.45,h:1.25,fill:{color:i?SB_C.ol:SB_C.vo},line:{color:i?SB_C.ol:SB_C.vo,width:0}});
+      sbT(s,'0'+(i+1),2.2,y,1.45,1.25,{fontFace:SB_TIT,fontSize:30,color:SB_C.bl,align:'center',valign:'middle'});
+      s.addShape(p.ShapeType.rect,{x:3.85,y:y+0.17,w:7.3,h:0.9,fill:{color:SB_C.cl},line:{color:SB_C.cl,width:0}});
+      sbT(s,t,4.15,y+0.17,6.9,0.9,{fontSize:20,bold:true,valign:'middle'}); });
+  }
+  sbSeparador(p,1,'BOLETÍN DE RESULTADO OPERACIONAL');
+  // resumen
+  { const s=sbContenido(p,null);
+    sbT(s,TT,1.75,0.2,11.1,0.75,{fontFace:SB_TIT,fontSize:22,color:SB_C.ne,valign:'middle'});
+    const u=(d.unidades||'').replace(/\//g,'-');
+    sbT(s,u,1.75,0.95,11.1,0.4,{fontSize:sbPt([u],11.1,0.4,14,9,0),bold:true,color:SB_C.vo,valign:'middle'});
+    await sbFoto(s,mapa,0.55,1.5,4.3,2.45,'cover');
+    await sbFoto(s,sbFotoN(fotos,0),5.0,1.5,3.85,2.45,'contain');
+    await sbFoto(s,sbFotoN(fotos,1),9.0,1.5,3.85,2.45,'contain');
+    const H=(t,o)=>({text:t,options:Object.assign({fill:{color:SB_C.vo},color:SB_C.bl,bold:true,align:'center'},o||{})});
+    const A=(t)=>({text:t,options:{fill:{color:SB_C.ar},color:SB_C.tx,bold:true,align:'center'}});
+    const V=(t)=>({text:t,options:{fill:{color:SB_C.cl},color:SB_C.ro,bold:true,align:'center',fontSize:11}});
+    const B={type:'solid',pt:0.75,color:'FFFFFF'};
+    s.addTable([[H('TIPO DE OPERACIÓN',{colspan:3})],[A('CONJUNTA'),A('COORDINADA'),A('INTERAGENCIAL')],[V(''),V('✓'),V('')]],
+      {x:0.55,y:4.15,w:4.6,colW:[1.4,1.6,1.6],rowH:0.3,fontFace:SB_TXT,fontSize:8,valign:'middle',border:B});
+    s.addTable([[H('FUERZA PARTICIPANTE',{colspan:4})],[A('EJÉRCITO'),V('✓'),A('ARMADA'),V('')],[A('FUERZA AÉREA'),V(''),A('PONAL'),V('')]],
+      {x:0.55,y:5.2,w:4.6,colW:[1.55,0.75,1.55,0.75],rowH:0.3,fontFace:SB_TXT,fontSize:8,valign:'middle',border:B});
+    sbT(s,'SECRETO',0.55,6.25,4.6,0.35,{fontSize:12,bold:true,color:SB_C.ro,align:'center'});
+    const hdr=['OPERACIONES CONJUNTAS','INTELIGENCIA','PLANEAMIENTO','EJECUCIÓN','CONSOLIDACIÓN','JUDICIALIZACIÓN'].map(t=>H(t));
+    const filas=[['EJÉRCITO',1,1,1,1,0],['ARMADA',0,0,0,0,0],['FUERZA AÉREA',0,0,0,0,0],['PONAL',0,0,0,0,0],['FISCALÍA',0,0,0,0,1]]
+      .map((f,r)=>[H(f[0])].concat(f.slice(1).map(v=>({text:v?'✓':'',options:{fill:{color:r%2?SB_C.cl:SB_C.ar},color:SB_C.ro,bold:true,align:'center',fontSize:11}}))));
+    s.addTable([hdr].concat(filas),{x:5.35,y:4.15,w:7.5,colW:[1.6,1.15,1.2,1.1,1.25,1.2],rowH:0.45,fontFace:SB_TXT,fontSize:8,valign:'middle',border:B});
+  }
+  // tabla de datos
+  { const s=sbContenido(p,TT);
+    const acc=sbLineas(d.acciones_subsiguientes).filter(x=>x.trim());
+    const hech=d.hechos||'';
+    const ptH=sbPt([hech],9.7,2.3,12,8,0.2), ptA=sbPt(acc,9.7,1.1,12,8,0.4);
+    const E=t=>({text:t,options:{fill:{color:SB_C.vo},color:SB_C.bl,bold:true,fontSize:12}});
+    const C=(t,o)=>({text:t,options:Object.assign({fill:{color:SB_C.cl},color:SB_C.tx,fontSize:12},o||{})});
+    const filas=[
+      [E('UNIDAD'),C(d.unidad_corta||'')],
+      [E('CUÁNDO'),C(d.cuando||'')],
+      [E('UBICACIÓN'),C([{text:`Departamento: ${d.departamento||''}`,options:{breakLine:true}},{text:`Municipio: ${d.municipio||''}.`}])],
+      [E('ENEMIGO'),C(d.enemigo||'')],
+      [E('HECHOS'),C(hech,{fontSize:ptH,align:'justify'})],
+      [E('ACCIONES SUBSIGUIENTES'),C((acc.length?acc:['']).map((t,i)=>({text:t,options:{bullet:{code:'27A2'},breakLine:i<acc.length-1}})),{fontSize:ptA})]
+    ];
+    s.addTable(filas,{x:0.55,y:1.5,w:12.3,colW:[2.6,9.7],rowH:[0.45,0.45,0.7,0.45,2.15,1.1],fontFace:SB_TXT,valign:'middle',margin:0.06,border:{type:'solid',pt:0.75,color:'FFFFFF'}});
+  }
+  // resultados
+  { const s=sbContenido(p,TT);
+    sbTarjeta(p,s,0.55,1.5,6.6,5.35,'RESULTADOS · MATERIAL',d.resultados_material,16,{negritaEnc:true});
+    sbTarjeta(p,s,7.35,1.5,5.5,5.35,'AFECTACIÓN',d.afectacion,16,{just:true});
+  }
+  sbSeparador(p,2,'REGISTRO FOTOGRÁFICO');
+  { const s=sbContenido(p,'FOTOS DE LA OPERACIÓN');
+    for(let i=0;i<3;i++) await sbFoto(s,sbFotoN(fotos,i),0.55+i*4.15,2.0,4.0,3.8,'contain');
+  }
+  sbFondo(p.addSlide(),'cierre');
+  return p;
+}
+// envoltorios: devuelven un objeto con writeFile / write tras armar
+function sbArmarSlide(d,m,f){ return sbDiferido(()=>sbArmarSlideAsync(d,m,f)); }
+function sbArmarBoletin(d,m,f){ return sbDiferido(()=>sbArmarBoletinAsync(d,m,f)); }
+function sbDiferido(fn){ return { writeFile:async o=>(await fn()).writeFile(o), write:async o=>(await fn()).write(o) }; }
+
+/* =====================================================================
+   CARPETAS (automático)
+   ===================================================================== */
+const SB_IMG=/\.(jpe?g|png|webp|bmp|gif)$/i, SB_DOC=/\.(pdf|jpe?g|png|webp|bmp|gif|tiff?)$/i;
+function sbDropInit(){
+  const z=document.getElementById('sbDrop'); if(!z||z.dataset.ok) return; z.dataset.ok=1;
+  ['dragenter','dragover'].forEach(ev=>z.addEventListener(ev,e=>{e.preventDefault(); z.classList.add('over');}));
+  z.addEventListener('dragleave',()=>z.classList.remove('over'));
+  z.addEventListener('drop',async e=>{ e.preventDefault(); z.classList.remove('over');
+    const ents=[...e.dataTransfer.items].map(i=>i.webkitGetAsEntry&&i.webkitGetAsEntry()).filter(Boolean);
+    if(!ents.length){ sbToast('Suelta una carpeta'); return; }
+    document.getElementById('sbCarpLista').textContent='Leyendo carpetas…';
+    const acc=[]; for(const en of ents) await sbRecorrer(en,acc); sbAgrupar(acc); });
+}
+function sbLeerDir(dir){ return new Promise(ok=>{ const r=dir.createReader(), out=[];
+  const lote=()=>r.readEntries(es=>{ if(!es.length){ok(out);return;} out.push(...es); lote(); },()=>ok(out)); lote(); }); }
+async function sbRecorrer(en,acc){
+  if(en.isFile){ const f=await new Promise(ok=>en.file(ok,()=>ok(null))); if(f) acc.push({file:f,ruta:en.fullPath.replace(/^\//,'')}); }
+  else if(en.isDirectory){ for(const e of await sbLeerDir(en)) await sbRecorrer(e,acc); }
+}
+function sbCarpElegida(files){ sbAgrupar([...files].map(f=>({file:f,ruta:f.webkitRelativePath||f.name}))); }
+function sbAgrupar(items){
+  const g={};
+  items.forEach(({file,ruta})=>{ const n=file.name.toLowerCase();
+    if(n==='thumbs.db'||n==='.ds_store'||n.startsWith('~$')||!SB_DOC.test(n)) return;
+    const p=ruta.split('/'); const k=p.length>=2?p.slice(0,-1).join('/'):'(raíz)'; (g[k]=g[k]||[]).push(file); });
+  SB.carp=Object.keys(g).sort().map(k=>{
+    const fs=g[k]; let hr=fs.find(f=>{ const n=f.name.toLowerCase(); return n.startsWith('hr')||n.includes('radiograma')||n.startsWith('rad'); });
+    if(!hr){ const pdfs=fs.filter(f=>/\.pdf$/i.test(f.name)); if(pdfs.length===1) hr=pdfs[0]; }
+    return {nombre:k.split('/').pop(), ruta:k, hr, fotos:fs.filter(f=>f!==hr&&SB_IMG.test(f.name)), todos:fs};
+  });
+  document.getElementById('sbCarpLista').innerHTML=SB.carp.length?
+    `<b>${SB.carp.length} carpeta(s) detectada(s):</b><br>`+SB.carp.map(c=>`• ${sbEsc(c.ruta)} — ${c.hr?'HR: '+sbEsc(c.hr.name):'<span style="color:var(--danger-text)">sin HR</span>'} · ${c.fotos.length} foto(s)`).join('<br>')
+    :'No se encontraron archivos útiles (PDF o imágenes).';
+}
+async function sbProcesarCarpetas(){
+  if(!SB.carp.length){ sbToast('Primero elige o arrastra la carpeta madre'); return; }
+  const llave=sbLlave();
+  if(!llave && !confirm('No hay llave de Claude: los HR no se leerán y los archivos saldrán con los datos en blanco. ¿Seguir?')) return;
+  const btn=document.getElementById('sbCarpBtn'); btn.disabled=true;
+  try{ await cargarPptxGen(); await sbCargarJSZip(); }catch(e){ sbToast('No se pudo cargar el generador (revisa la conexión)'); btn.disabled=false; return; }
+  const modelo=document.getElementById('sbModelo').value, capa=document.getElementById('sbCarpCapa').value, zoom=+document.getElementById('sbCarpZoom').value;
+  SB.carpRes=SB.carp.map(c=>({c,estado:'espera'}));
+  document.getElementById('sbCarpRes').style.display=''; document.getElementById('sbZipBtn').style.display='none'; sbPintarRes();
+  for(const r of SB.carpRes){
+    const c=r.c;
+    if(!c.hr){ r.estado='no'; r.detalle='No se encontró el HR en la carpeta'; sbPintarRes(); continue; }
+    try{
+      r.estado='run'; r.detalle='Leyendo el HR…'; sbPintarRes();
+      let d=Object.assign({},SB_DEF);
+      if(llave){ const x=await sbClaudeLeer([c.hr],modelo); Object.assign(d,x.datos); }
+      r.detalle='Armando mapa y fotos…'; sbPintarRes();
+      const fotos=[]; for(const f of c.fotos){ try{ fotos.push(await sbImg(f)); }catch(e){} }
+      const co=sbParseCoord(d.coordenada);
+      const mapa=co?await sbPantallazo(co[0],co[1],zoom,capa,[{tipo:'obj',lat:co[0],lng:co[1]}]):null;
+      r.detalle='Generando PowerPoint…'; sbPintarRes();
+      const nom=sbSlug(d.operacion_nombre||c.nombre);
+      r.slide={nombre:`SLIDE_${nom}.pptx`, blob:await sbArmarSlide(d,mapa,fotos).write({outputType:'blob'})};
+      r.boletin={nombre:`BOLETIN_${nom}.pptx`, blob:await sbArmarBoletin(d,mapa,fotos).write({outputType:'blob'})};
+      r.mapa=mapa; r.nom=nom; r.estado='ok'; r.detalle=''; r.sinDatos=!llave;
+    }catch(e){ console.error(e); r.estado='no'; r.detalle='Falló: '+(e.message||e); }
+    sbPintarRes();
+  }
+  btn.disabled=false;
+  if(SB.carpRes.some(r=>r.estado==='ok')) document.getElementById('sbZipBtn').style.display='';
+}
+function sbPintarRes(){
+  document.getElementById('sbCarpTb').innerHTML=SB.carpRes.map((r,i)=>{
+    const c=r.c, st=r.estado==='ok'?'<span class="st-ok">✔ generada</span>'+(r.sinDatos?' <span class="sb-nota">(sin leer)</span>':'')
+      :r.estado==='no'?'<span class="st-no">‼ revisar</span>':r.estado==='run'?'<span class="st-run">⏳ '+sbEsc(r.detalle)+'</span>':'<span class="sb-nota">en espera</span>';
+    const dl=r.estado==='ok'?`<a onclick="sbBajar(${i},'slide')">SLIDE</a> · <a onclick="sbBajar(${i},'boletin')">BOLETÍN</a>`:(r.estado==='no'?sbEsc(r.detalle):'');
+    return `<tr><td>${sbEsc(c.nombre)}</td><td>${st}</td><td>${c.hr?sbEsc(c.hr.name):'—'}</td><td>${c.fotos.length}</td><td>${dl}</td></tr>`;
+  }).join('');
+}
+function sbBajarBlob(blob,nombre){ const a=document.createElement('a'); a.href=URL.createObjectURL(blob); a.download=nombre; document.body.appendChild(a); a.click(); setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove();},4000); }
+function sbBajar(i,k){ const r=SB.carpRes[i]; if(r&&r[k]) sbBajarBlob(r[k].blob,r[k].nombre); }
+function sbCargarJSZip(){
+  if(window.JSZip) return Promise.resolve();
+  const urls=['https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js','https://cdn.jsdelivr.net/npm/jszip@3.10.1/dist/jszip.min.js','https://unpkg.com/jszip@3.10.1/dist/jszip.min.js'];
+  return urls.reduce((pr,u)=>pr.catch(()=>new Promise((ok,ko)=>{ const s=document.createElement('script'); s.src=u; s.onload=()=>window.JSZip?ok():ko(); s.onerror=ko; document.head.appendChild(s); })),Promise.reject());
+}
+async function sbDescargarZip(){
+  const b=document.getElementById('sbZipBtn'); b.disabled=true; b.textContent='Armando el .zip…';
+  try{
+    await sbCargarJSZip(); const z=new JSZip();
+    for(const r of SB.carpRes.filter(r=>r.estado==='ok'))
+      await sbPaquete(sbSlug(r.c.nombre),[r.c.hr],r.c.fotos,r.mapa,r.slide,r.boletin,z);
+    const blob=await z.generateAsync({type:'blob'});
+    const t=new Date(), stamp=`${t.getFullYear()}${String(t.getMonth()+1).padStart(2,'0')}${String(t.getDate()).padStart(2,'0')}_${String(t.getHours()).padStart(2,'0')}${String(t.getMinutes()).padStart(2,'0')}`;
+    sbBajarBlob(blob,`RESULTADO_${stamp}.zip`);
+  }catch(e){ sbToast('No se pudo armar el .zip: '+(e.message||e)); }
+  b.disabled=false; b.textContent='⬇ Descargar todo (.zip)';
+}
 
 </script>
 
